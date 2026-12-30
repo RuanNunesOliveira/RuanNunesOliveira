@@ -1,9 +1,13 @@
 ### 💻 Projetos
-<a href="https://ruannunesoliveira.github.io/Calculadora-simples/">
-  <img src="./calculadora.png" alt="Calculadora feita com HTML, CSS e JavaScript" width="51%" />
-</a>
-<p>
-  Calculadora simples, com funções: Soma, Subtração, Multiplicação, Divisão e porcentagem.
+
+<p align="center">
+  <a href="https://ruannunesoliveira.github.io/Calculadora-simples/">
+    <img src="./calculadora.png" alt="Calculadora" width="400" />
+  </a>
   <br>
-  https://github.com/RuanNunesOliveira/Calculadora-simples
+  <b>
+    Calculadora simples, com funções: Soma, Subtração, Multiplicação, Divisão e porcentagem.
+  <b/>
+  <br>
+    https://github.com/RuanNunesOliveira/Calculadora-simples
 </p>
